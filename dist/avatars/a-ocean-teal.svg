@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ocean Teal A avatar">
+  <defs>
+    <radialGradient id="ot-bg" cx="30%" cy="22%" r="88%">
+      <stop offset="0%" stop-color="#13383b" />
+      <stop offset="56%" stop-color="#0b1d20" />
+      <stop offset="100%" stop-color="#061012" />
+    </radialGradient>
+    <linearGradient id="ot-teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#aefdf0" />
+      <stop offset="50%" stop-color="#35d1c6" />
+      <stop offset="100%" stop-color="#1c8b99" />
+    </linearGradient>
+    <filter id="ot-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.7" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <circle cx="32" cy="32" r="29.5" fill="url(#ot-bg)" stroke="url(#ot-teal)" stroke-width="2.4" />
+  <circle cx="32" cy="32" r="24.8" fill="none" stroke="#5ef0e4" stroke-opacity="0.2" stroke-width="1" />
+  <g filter="url(#ot-glow)">
+    <path d="M18.2 46.6 L32 16.4 L45.8 46.6" fill="none" stroke="url(#ot-teal)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Sweeping wave crossbar -->
+    <path d="M20 36.2 Q26 32 32 36.2 T44 36.2" fill="none" stroke="#d1fff8" stroke-width="2.9" stroke-linecap="round" />
+    <circle cx="32" cy="12" r="1.8" fill="#c7fff7" />
+  </g>
+</svg>

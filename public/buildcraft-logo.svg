@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BA luxury monogram logo">
+  <defs>
+    <radialGradient id="ba-bg" cx="28%" cy="18%" r="92%">
+      <stop offset="0%" stop-color="#23332a" />
+      <stop offset="52%" stop-color="#131b17" />
+      <stop offset="100%" stop-color="#0b100d" />
+    </radialGradient>
+    <linearGradient id="ba-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e9ffa6" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#c7ee74" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#69cca0" stop-opacity="0.58" />
+    </linearGradient>
+    <linearGradient id="ba-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="42%" stop-color="#c7ee74" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ba-gold-lime" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2ffbf" />
+      <stop offset="50%" stop-color="#c7ee74" />
+      <stop offset="100%" stop-color="#9ad86a" />
+    </linearGradient>
+    <linearGradient id="ba-mint-lime" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#e6ffac" />
+      <stop offset="55%" stop-color="#8cdcb3" />
+      <stop offset="100%" stop-color="#4ba984" />
+    </linearGradient>
+    <linearGradient id="ba-slash" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7fd6ae" />
+      <stop offset="100%" stop-color="#ecffaa" />
+    </linearGradient>
+    <filter id="ba-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.9" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Premium dark emerald squircle base -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#ba-bg)" stroke="url(#ba-border)" stroke-width="1.6" />
+  <!-- Subtle glass diagonal sheen -->
+  <path d="M18 2 H46 Q62 2 62 18 V26 C44 20 22 31 2 41 V18 Q2 2 18 2 Z" fill="url(#ba-sheen)" />
+  <!-- Fine inner architectural hairline frame -->
+  <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" fill="none" stroke="#d8f49d" stroke-opacity="0.14" stroke-width="0.9" />
+
+  <!-- Monogram glow ambient core -->
+  <ellipse cx="32" cy="31" rx="20" ry="13" fill="#c7ee74" opacity="0.065" />
+
+  <!-- Editorial Architectural B -->
+  <g filter="url(#ba-glow)">
+    <!-- Top & bottom hairline serifs for luxury feel -->
+    <path d="M9.6 15.8 H18.2 M9.6 46.2 H18.2" fill="none" stroke="url(#ba-gold-lime)" stroke-width="1.7" stroke-linecap="round" opacity="0.85" />
+    <!-- Sculpted B spine -->
+    <rect x="11.6" y="15.8" width="4.6" height="30.4" rx="1" fill="url(#ba-gold-lime)" />
+    <!-- Sweeping B upper & lower bowls -->
+    <path
+      d="M15 17.5 H22 C27.2 17.5 29.2 20.5 29.2 24 C29.2 27.6 26.8 30.2 21.8 30.2 H15"
+      fill="none"
+      stroke="url(#ba-gold-lime)"
+      stroke-width="3.2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M15 30.2 H22.8 C28.5 30.2 30.6 33.4 30.6 37.6 C30.6 42 27.8 44.6 22.4 44.6 H15"
+      fill="none"
+      stroke="url(#ba-gold-lime)"
+      stroke-width="3.4"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+
+  <!-- Stylized Architectural A (interlocks delicately beside B) -->
+  <g filter="url(#ba-glow)">
+    <!-- Left leg (sleek refined stroke) -->
+    <path
+      d="M32.4 46.1 L42.9 16.4"
+      fill="none"
+      stroke="url(#ba-mint-lime)"
+      stroke-width="3.2"
+      stroke-linecap="round"
+    />
+    <!-- Right leg (stronger architectural weight for high-contrast elegance) -->
+    <path
+      d="M42.9 16.4 L53.4 46.1"
+      fill="none"
+      stroke="url(#ba-gold-lime)"
+      stroke-width="4.5"
+      stroke-linecap="round"
+    />
+    <!-- Subtle apex cap bevel -->
+    <circle cx="42.9" cy="15.8" r="1.45" fill="#f3ffc7" />
+    <!-- Dynamic floating diagonal light-beam crossbar -->
+    <path
+      d="M36.3 36.8 L49.7 32.8"
+      fill="none"
+      stroke="url(#ba-slash)"
+      stroke-width="3.0"
+      stroke-linecap="round"
+    />
+    <!-- Delicate bottom foot serifs on A -->
+    <path d="M30.0 46.2 H35.2 M50.2 46.2 H55.6" fill="none" stroke="url(#ba-gold-lime)" stroke-width="1.6" stroke-linecap="round" opacity="0.82" />
+  </g>
+
+  <!-- Signature minimal bottom drafting line + center diamond pip -->
+  <path d="M12.5 52.2 H28.5 M35.5 52.2 H51.5" stroke="url(#ba-slash)" stroke-width="1.15" stroke-linecap="round" opacity="0.58" />
+  <path d="M32 50.3 L33.9 52.2 L32 54.1 L30.1 52.2 Z" fill="#d9f998" />
+</svg>

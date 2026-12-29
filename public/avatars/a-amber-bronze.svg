@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Amber Bronze A avatar">
+  <defs>
+    <radialGradient id="ab-bg" cx="30%" cy="22%" r="88%">
+      <stop offset="0%" stop-color="#3a291a" />
+      <stop offset="56%" stop-color="#1b140d" />
+      <stop offset="100%" stop-color="#0d0906" />
+    </radialGradient>
+    <linearGradient id="ab-copper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe1ba" />
+      <stop offset="48%" stop-color="#de914e" />
+      <stop offset="100%" stop-color="#8c4e1f" />
+    </linearGradient>
+    <filter id="ab-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.4" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <circle cx="32" cy="32" r="29.5" fill="url(#ab-bg)" stroke="url(#ab-copper)" stroke-width="2.5" />
+  <!-- Architectural hexagon inner seal -->
+  <polygon points="32,8.5 52.3,20.2 52.3,43.8 32,55.5 11.7,43.8 11.7,20.2" fill="none" stroke="#eab070" stroke-opacity="0.28" stroke-width="1.2" />
+  <g filter="url(#ab-glow)">
+    <path d="M20.4 45.2 L32 18.2 L43.6 45.2" fill="none" stroke="url(#ab-copper)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="24.5" y="34.5" width="15" height="3.8" rx="1.9" fill="#ffd9ad" />
+  </g>
+</svg>

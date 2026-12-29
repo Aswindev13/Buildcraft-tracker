@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sunset Coral A avatar">
+  <defs>
+    <radialGradient id="sc-bg" cx="30%" cy="22%" r="86%">
+      <stop offset="0%" stop-color="#3f2424" />
+      <stop offset="56%" stop-color="#1e1416" />
+      <stop offset="100%" stop-color="#0f0a0b" />
+    </radialGradient>
+    <linearGradient id="sc-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd59e" />
+      <stop offset="50%" stop-color="#f28c74" />
+      <stop offset="100%" stop-color="#c95b6f" />
+    </linearGradient>
+    <filter id="sc-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.6" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <circle cx="32" cy="32" r="29.5" fill="url(#sc-bg)" stroke="url(#sc-grad)" stroke-width="2.4" />
+  <circle cx="32" cy="32" r="24.8" fill="none" stroke="#f7a98d" stroke-opacity="0.2" stroke-width="1" />
+  <g filter="url(#sc-glow)">
+    <!-- Bold rounded geometric A -->
+    <path d="M19 46.5 Q25 30 32 16.5 Q39 30 45 46.5" fill="none" stroke="url(#sc-grad)" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Glowing sun crossbar dot + arc -->
+    <path d="M24 37.5 Q32 34.5 40 37.5" fill="none" stroke="#ffe1b5" stroke-width="3.4" stroke-linecap="round" />
+    <circle cx="32" cy="28.2" r="2.2" fill="#ffe1b5" />
+  </g>
+</svg>

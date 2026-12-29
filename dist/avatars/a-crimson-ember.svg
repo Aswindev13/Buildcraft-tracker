@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Crimson Ember A avatar">
+  <defs>
+    <radialGradient id="ce-bg" cx="32%" cy="22%" r="88%">
+      <stop offset="0%" stop-color="#3f1a1f" />
+      <stop offset="56%" stop-color="#1b0e11" />
+      <stop offset="100%" stop-color="#0d0708" />
+    </radialGradient>
+    <linearGradient id="ce-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffbf86" />
+      <stop offset="48%" stop-color="#ff5e62" />
+      <stop offset="100%" stop-color="#b81d38" />
+    </linearGradient>
+    <linearGradient id="ce-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4d5a" />
+      <stop offset="100%" stop-color="#ffd194" />
+    </linearGradient>
+    <filter id="ce-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.8" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <circle cx="32" cy="32" r="29.5" fill="url(#ce-bg)" stroke="url(#ce-grad)" stroke-width="2.5" />
+  <circle cx="32" cy="32" r="25" fill="none" stroke="#ff7c6e" stroke-opacity="0.22" stroke-width="1" />
+  <g filter="url(#ce-glow)">
+    <path d="M17.5 47.2 L32 15.2 L46.5 47.2" fill="none" stroke="url(#ce-grad)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M23.8 36.2 L32 39.2 L40.2 36.2" fill="none" stroke="url(#ce-bar)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M32 23.6 L34.2 27 L32 30.4 L29.8 27 Z" fill="#ffd9a8" />
+  </g>
+</svg>
